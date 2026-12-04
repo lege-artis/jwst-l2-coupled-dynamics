@@ -124,7 +124,7 @@ case-aware identifier discipline.
 
 - Code: Apache License 2.0
 - Documentation: CC-BY-SA-4.0
-- Names: TRADEMARK.md declares MIM2000 / Improwave / Petr Yamyang protected
+- Names: TRADEMARK.md declares MIM2000 / Improwave / Petr Zemla protected
 
 ### Build-chain lessons applied (carried from lege-artis/fourier)
 
@@ -183,7 +183,7 @@ case-aware identifier discipline.
 ## Citation
 
 ```
-Yamyang, P. (2026). lege-artis/jwst-l2-coupled-dynamics v0.1.0 —
+Zemla, P. (2026). lege-artis/jwst-l2-coupled-dynamics v0.1.0 —
 Python + Fortran canonical reference implementations of two-rigid-body
 gravitationally-coupled dynamics. https://github.com/lege-artis/jwst-l2-coupled-dynamics
 (tag v0.1.0)

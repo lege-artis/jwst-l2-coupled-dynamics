@@ -181,7 +181,7 @@ Python oracle) element-wise at Higham §4.2 Option G tolerance.
   `RELEASE-NOTES-*.md`, this file): Creative Commons Attribution-ShareAlike
   4.0 International — see `LICENSE-DOCS`
 * **Trademark notice**: `MIM2000`, `Improwave`, and the personal name
-  `Petr Yamyang` are not licensed for derivative use — see `TRADEMARK.md`
+  `Petr Zemla` are not licensed for derivative use — see `TRADEMARK.md`
 
 ## Central references
 
@@ -196,7 +196,7 @@ Kapitoly 6-8. Full bibliography in `shared/reference-bibliography/refs.bib`.
 ## Citation
 
 ```
-Yamyang, P. (2026). lege-artis/jwst-l2-coupled-dynamics v0.1.0 —
+Zemla, P. (2026). lege-artis/jwst-l2-coupled-dynamics v0.1.0 —
 Python + Fortran canonical reference implementations of two-rigid-body
 gravitationally-coupled dynamics. https://github.com/lege-artis/jwst-l2-coupled-dynamics
 (tag v0.1.0)

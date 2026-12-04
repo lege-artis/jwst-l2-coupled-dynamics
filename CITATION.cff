@@ -3,16 +3,15 @@
 # Renders as "Cite this repository" on GitHub.
 
 cff-version: 1.2.0
-title: "lege-artis/jwst-l2-coupled-dynamics"
+title: "lege-artis/jwst-l2-coupled-dynamics: canonical reference implementation of two gravitationally coupled rigid bodies"
 message: >-
   If you use this software, please cite both the software and any
   forthcoming publication associated with it.
 type: software
 authors:
   - given-names: Petr
-    family-names: Yamyang
-    email: petr.yamyang@gmail.com
-    affiliation: lege-artis
+    family-names: Zemla
+    orcid: "https://orcid.org/0009-0005-1977-5425"
 abstract: >-
   Canonical reference implementation of two-rigid-body
   gravitationally-coupled dynamics, anchored on a JWST-like primary and
@@ -25,7 +24,10 @@ abstract: >-
   specialisation, analytical limits and validation gates with five
   closed-form testbeds. Cross-validated against Python oracle at
   ULP * sqrt(N) tolerance (Higham 2002 Option G); doctrine sec. 4.4
-  C1-C4 acceptance criteria met at the v0.1.0 release tag.
+  C1-C4 acceptance criteria met at the v0.1.0 release tag. Since v0.2.0 a
+  symplectic integrator on SE(3) x SE(3); since v0.3.0 the full
+  twelve-dimensional Lyapunov spectrum via a Lie-algebraic cocycle;
+  canonical-tier documentation in English and Czech.
 keywords:
   - rigid-body dynamics
   - gravitational coupling
@@ -38,11 +40,11 @@ keywords:
   - canonical-tier documentation
   - lege-artis
 repository-code: "https://github.com/lege-artis/jwst-l2-coupled-dynamics"
-url: "https://github.com/lege-artis"
+url: "https://github.com/lege-artis/jwst-l2-coupled-dynamics"
 license: Apache-2.0
 license-url: "https://www.apache.org/licenses/LICENSE-2.0"
-version: 0.1.0
-date-released: 2026-05-25
+version: 0.3.2
+date-released: 2026-12-04
 # Preferred citation block — populated when the companion paper is
 # accepted on arXiv. For now, software-only citation per the top-level
 # block above is canonical.
@@ -50,7 +52,8 @@ date-released: 2026-05-25
 #   type: article
 #   authors:
 #     - given-names: Petr
-#       family-names: Yamyang
+#       family-names: Zemla
+#       orcid: "https://orcid.org/0009-0005-1977-5425"
 #   title: "Coupled rigid-body dynamics of JWST-like primary and probe-like secondary at deep-space Lagrange points"
 #   year: 2026
 #   journal: "arXiv preprint"

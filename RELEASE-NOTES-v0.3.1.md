@@ -72,5 +72,5 @@ None. No numerical results change; only documentation and added tests.
 
 ## Citation
 
-Yamyang, P. (2026). lege-artis/jwst-l2-coupled-dynamics v0.3.1.
+Zemla, P. (2026). lege-artis/jwst-l2-coupled-dynamics v0.3.1.
 https://github.com/lege-artis/jwst-l2-coupled-dynamics (tag v0.3.1)
